@@ -22,6 +22,7 @@ geographical regions and analysis periods.
 | [MODIS_Annual_Evapotranspiration.js](MODIS_Annual_Evapotranspiration.js) | MOD16A2GF V6.1 | Annual evapotranspiration estimation |
 | [Landsat_Land_Surface_Temperature.js](Landsat_Land_Surface_Temperature.js) | Landsat | Land surface temperature estimation |
 | [Landsat_Mean_LST_Time_Series.js](Landsat_Mean_LST_Time_Series.js) | Landsat Collection 2 | Mean LST estimation, gap filling and time-series analysis |
+| [Landsat_Mean_NDVI.js](Landsat_Mean_NDVI.js) | Landsat Collection 2 | Mean vegetation index estimation |
 
 Additional scripts for hydrological and environmental
 applications may be included in future updates.
@@ -253,3 +254,29 @@ including Abdelrazek Elnashar.
 If you use or adapt the publication-related research
 scripts, please cite the original scientific publication
 and the underlying LST retrieval methodology.
+
+## Mean Normalized Difference Vegetation Index (NDVI)
+
+This script calculates mean NDVI using Landsat
+Collection 2 surface reflectance imagery for
+user-defined geographical regions and analysis periods.
+
+### Features
+
+- Landsat 4, 5, 7, 8 and 9 support
+- User-defined region of interest
+- Customizable analysis period
+- Surface reflectance scaling
+- Optional cloud and radiometric quality masking
+- Temporal mean NDVI estimation
+- Regional mean NDVI calculation
+- Valid observation counts
+- GeoTIFF export
+
+### Associated Publication
+
+Oad et al. (2023).
+Remote Sensing Applications: Society and Environment,
+29, 100915.
+
+https://doi.org/10.1016/j.rsase.2022.100915
