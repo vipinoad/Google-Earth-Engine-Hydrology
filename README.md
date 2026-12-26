@@ -204,3 +204,52 @@ retrieval module developed by Ermida et al. (2020).
 https://orcid.org/0000-0001-8008-5670
 
 https://doi.org/10.3390/rs12091471
+
+
+## Associated Scientific Publication
+
+The land surface temperature (LST) research workflows
+in this repository include code associated with the
+following peer-reviewed publication:
+
+Oad, V. K., Szymkiewicz, A., Khan, N. A., Ashraf, S.,
+Nawaz, R., Elnashar, A., Saad, S., & Qureshi, A. H. (2023).
+
+Time series analysis and impact assessment of the
+temperature changes on the vegetation and the water
+availability: A case study of Bakun-Murum Catchment
+Region in Malaysia.
+
+Remote Sensing Applications: Society and Environment,
+29, 100915.
+
+DOI: https://doi.org/10.1016/j.rsase.2022.100915
+
+### Research Code
+
+- Original publication code: Historical implementation
+  using Landsat Collection 1, preserved for reproducibility.
+
+- Generalized implementation: Adapted for user-defined
+  study areas using Landsat Collection 2.
+
+The generalized implementation is not an exact numerical
+reproduction of the published analysis.
+
+### Algorithm Attribution
+
+The Statistical Mono-Window LST retrieval algorithm uses
+the open-source Google Earth Engine module developed by
+Ermida et al. (2020).
+
+https://doi.org/10.3390/rs12091471
+
+The collaborative research workflow also acknowledges
+the contributions of the co-authors of Oad et al. (2023),
+including Abdelrazek Elnashar.
+
+## Citation
+
+If you use or adapt the publication-related research
+scripts, please cite the original scientific publication
+and the underlying LST retrieval methodology.
