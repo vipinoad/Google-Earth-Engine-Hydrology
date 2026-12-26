@@ -24,6 +24,7 @@ geographical regions and analysis periods.
 | [Landsat_Mean_LST_Time_Series.js](Landsat_Mean_LST_Time_Series.js) | Landsat Collection 2 | Mean LST estimation, gap filling and time-series analysis |
 | [Landsat_Mean_NDVI.js](Landsat_Mean_NDVI.js) | Landsat Collection 2 | Mean vegetation index estimation |
 | [Landsat_Mean_NDWI.js](Landsat_Mean_NDWI.js) | Landsat Collection 2 | Mean water index estimation and surface water identification |
+| Leaf Area Index (LAI) | Landsat 8/9 Collection 2 Level 2 | 30 m | SAVI-based LAI estimation, temporal mean, regional statistics and time series | [View Code](LAI_Mean_Landsat8_9.js) |
 
 Additional scripts for hydrological and environmental
 applications may be included in future updates.
@@ -325,3 +326,17 @@ imagery and area statistics.
 Users can customize the study area, reference samples,
 land-cover classes, acquisition dates, and classification
 algorithm according to their research requirements.
+
+### Leaf Area Index (LAI) Estimation
+
+This script estimates Leaf Area Index (LAI) from Landsat 8
+and Landsat 9 Collection 2 Level 2 surface reflectance imagery
+using the Soil-Adjusted Vegetation Index (SAVI) and an empirical
+SEBAL-based SAVI-LAI relationship.
+
+The workflow includes cloud masking, surface reflectance scaling,
+SAVI calculation, LAI estimation, temporal averaging, regional
+statistics, time-series visualization, and GeoTIFF export.
+
+Users can customize the study area, satellite, analysis period,
+SAVI soil brightness adjustment factor, and maximum LAI value.
