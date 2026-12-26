@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using the following information."
+title: "Google Earth Engine for Hydrological Applications"
+type: software
+authors:
+  - family-names: Oad
+    given-names: Vipin Kumar
+    affiliation: "Gdańsk University of Technology, Poland"
+abstract: "Open-source Google Earth Engine scripts for hydrological analysis, remote sensing, GIS, evapotranspiration estimation, and water resources assessment."
+keywords:
+  - Hydrology
+  - Google Earth Engine
+  - Remote Sensing
+  - GIS
+  - Evapotranspiration
+  - MODIS
+  - Water Resources Engineering
+  - Hydrological Modelling
