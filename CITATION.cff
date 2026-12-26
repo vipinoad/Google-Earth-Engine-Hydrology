@@ -16,3 +16,6 @@ keywords:
   - MODIS
   - Water Resources Engineering
   - Hydrological Modelling
+
+repository-code: "https://github.com/vipinoad/Google-Earth-Engine-Hydrology"
+license: MIT
