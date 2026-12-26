@@ -309,3 +309,19 @@ https://doi.org/10.1080/01431169608948714
 
 Oad et al. (2023).
 https://doi.org/10.1016/j.rsase.2022.100915
+
+### Land Use and Land Cover (LULC) Classification
+
+This script performs supervised land use and land cover
+classification using Landsat 8 Collection 2 Level 2 surface
+reflectance imagery in Google Earth Engine.
+
+The workflow includes image preprocessing, cloud masking,
+reference sample extraction, CART and Random Forest
+classification, accuracy assessment, land-cover area
+calculation, map visualization, and export of classified
+imagery and area statistics.
+
+Users can customize the study area, reference samples,
+land-cover classes, acquisition dates, and classification
+algorithm according to their research requirements.
