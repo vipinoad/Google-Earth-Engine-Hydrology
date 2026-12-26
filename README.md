@@ -19,7 +19,8 @@ geographical regions and analysis periods.
 
 | Script | Dataset | Application |
 |---|---|---|
-| MODIS_Annual_Evapotranspiration.js | MOD16A2GF V6.1 | Annual evapotranspiration estimation |
+| [MODIS_Annual_Evapotranspiration.js](MODIS_Annual_Evapotranspiration.js) | MOD16A2GF V6.1 | Annual evapotranspiration estimation |
+| [Landsat_Land_Surface_Temperature.js](Landsat_Land_Surface_Temperature.js) | Landsat | Land surface temperature estimation |
 
 Additional scripts for hydrological and environmental
 applications may be included in future updates.
@@ -145,3 +146,32 @@ improvements through GitHub.
 NASA for providing the MODIS satellite products and
 Google Earth Engine for providing the cloud-based
 geospatial analysis platform.
+
+## Land Surface Temperature Estimation
+
+The Landsat LST script estimates median land surface
+temperature for a user-defined geographical region
+and analysis period using the Statistical Mono-Window
+(SMW) algorithm.
+
+### Features
+
+- User-defined region of interest
+- Configurable Landsat satellite
+- Customizable analysis period
+- NDVI-based emissivity correction
+- Median LST estimation
+- Temperature conversion from Kelvin to Celsius
+- Valid observation count
+- GeoTIFF export
+
+### Methodology and Attribution
+
+The LST retrieval workflow utilizes the Google Earth
+Engine module developed by Ermida et al. (2020).
+
+Original repository:
+https://github.com/sofiaermida/Landsat_SMW_LST
+
+Reference:
+https://doi.org/10.3390/rs12091471
