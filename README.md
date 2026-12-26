@@ -23,6 +23,7 @@ geographical regions and analysis periods.
 | [Landsat_Land_Surface_Temperature.js](Landsat_Land_Surface_Temperature.js) | Landsat | Land surface temperature estimation |
 | [Landsat_Mean_LST_Time_Series.js](Landsat_Mean_LST_Time_Series.js) | Landsat Collection 2 | Mean LST estimation, gap filling and time-series analysis |
 | [Landsat_Mean_NDVI.js](Landsat_Mean_NDVI.js) | Landsat Collection 2 | Mean vegetation index estimation |
+| [Landsat_Mean_NDWI.js](Landsat_Mean_NDWI.js) | Landsat Collection 2 | Mean water index estimation and surface water identification |
 
 Additional scripts for hydrological and environmental
 applications may be included in future updates.
@@ -279,4 +280,32 @@ Oad et al. (2023).
 Remote Sensing Applications: Society and Environment,
 29, 100915.
 
+https://doi.org/10.1016/j.rsase.2022.100915
+
+## Mean Normalized Difference Water Index (NDWI)
+
+This script calculates mean NDWI using Landsat
+Collection 2 surface reflectance imagery for
+user-defined geographical regions and analysis periods.
+
+### Features
+
+- Landsat 4, 5, 7, 8 and 9 support
+- User-defined region of interest
+- Customizable analysis period
+- Surface reflectance scaling
+- Optional cloud and radiometric quality masking
+- Conventional NDWI calculation
+- Optional original reversed-band implementation
+- Temporal mean NDWI estimation
+- Regional mean NDWI calculation
+- Valid observation counts
+- GeoTIFF export
+
+### Scientific References
+
+McFeeters (1996).
+https://doi.org/10.1080/01431169608948714
+
+Oad et al. (2023).
 https://doi.org/10.1016/j.rsase.2022.100915
