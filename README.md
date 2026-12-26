@@ -21,6 +21,7 @@ geographical regions and analysis periods.
 |---|---|---|
 | [MODIS_Annual_Evapotranspiration.js](MODIS_Annual_Evapotranspiration.js) | MOD16A2GF V6.1 | Annual evapotranspiration estimation |
 | [Landsat_Land_Surface_Temperature.js](Landsat_Land_Surface_Temperature.js) | Landsat | Land surface temperature estimation |
+| [Landsat_Mean_LST_Time_Series.js](Landsat_Mean_LST_Time_Series.js) | Landsat Collection 2 | Mean LST estimation, gap filling and time-series analysis |
 
 Additional scripts for hydrological and environmental
 applications may be included in future updates.
@@ -174,4 +175,32 @@ Original repository:
 https://github.com/sofiaermida/Landsat_SMW_LST
 
 Reference:
+https://doi.org/10.3390/rs12091471
+
+## Mean LST and Time-Series Analysis
+
+This script combines ASTER-based and Landsat-based
+emissivity approaches to estimate land surface
+temperature for user-defined geographical regions.
+
+### Features
+
+- Landsat Collection 2 imagery
+- Cloud and radiometric quality masking
+- SAVI and LAI estimation
+- Surface emissivity correction
+- Mean and median LST composites
+- Gap filling using complementary LST estimates
+- Regional mean LST estimation
+- Temporal LST visualization
+- GeoTIFF export
+
+### Attribution
+
+The research workflow is adapted from code credited
+to Abdelrazek Elnashar and utilizes the SMW LST
+retrieval module developed by Ermida et al. (2020).
+
+https://orcid.org/0000-0001-8008-5670
+
 https://doi.org/10.3390/rs12091471
