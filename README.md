@@ -1,0 +1,147 @@
+# Google Earth Engine for Hydrological Applications
+
+An open-source collection of Google Earth Engine (GEE)
+scripts for hydrological analysis, remote sensing,
+GIS and water resources assessment.
+
+## Overview
+
+This repository provides reusable computational
+workflows for researchers, students and professionals
+working in hydrology, environmental engineering,
+water resources and Earth observation.
+
+The scripts are designed to support reproducible
+scientific research and can be adapted to different
+geographical regions and analysis periods.
+
+## Available Scripts
+
+| Script | Dataset | Application |
+|---|---|---|
+| MODIS_Annual_Evapotranspiration.js | MOD16A2GF V6.1 | Annual evapotranspiration estimation |
+
+Additional scripts for hydrological and environmental
+applications may be included in future updates.
+
+## Annual Evapotranspiration Estimation
+
+The evapotranspiration script estimates annual
+cumulative evapotranspiration using the MODIS
+MOD16A2GF Collection 6.1 dataset.
+
+### Dataset Information
+
+- Product: MODIS MOD16A2GF Collection 6.1
+- Provider: NASA
+- Spatial resolution: 500 m
+- Temporal resolution: 8 days
+- Output units: mm/year
+- Platform: Google Earth Engine
+- Output format: GeoTIFF
+
+Dataset documentation:
+
+https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD16A2GF
+
+## Requirements
+
+- Google Earth Engine account
+- Internet connection
+- User-defined region of interest
+- Basic understanding of JavaScript and GIS
+
+## How to Use
+
+1. Open the Google Earth Engine Code Editor:
+   https://code.earthengine.google.com/
+
+2. Copy the relevant JavaScript script from
+   this repository.
+
+3. Paste the script into the Earth Engine Code Editor.
+
+4. Define your region of interest by:
+   - Drawing a polygon;
+   - Specifying geographical coordinates; or
+   - Importing a shapefile or Earth Engine asset.
+
+5. Specify the required analysis year.
+
+6. Customize the visualization and export settings
+   if necessary.
+
+7. Run the script.
+
+8. Export the resulting data to Google Drive.
+
+## Customizable Parameters
+
+Users can modify the following parameters:
+
+- Region of interest
+- Analysis year
+- Visualization range and colour palette
+- Export spatial resolution
+- Coordinate reference system
+- Output filename and destination folder
+- Annual temporal coverage requirements
+
+## Scientific Considerations
+
+The scripts are intended for research and educational
+applications. Users should verify dataset availability,
+quality flags, temporal coverage, spatial resolution
+and suitability for their specific study area.
+
+The evapotranspiration implementation applies the
+documented MODIS scale factor and includes an optional
+annual temporal coverage check. Additional quality
+control may be required for specific applications.
+
+## Research Applications
+
+- Hydrological modelling
+- Evapotranspiration estimation
+- Water balance assessment
+- Catchment-scale hydrological analysis
+- Remote sensing and GIS
+- Water resources management
+- Environmental and climate change studies
+
+## Author
+
+**Vipin Kumar Oad**
+
+Researcher in Hydrology and Water Resources Engineering
+
+Gdańsk University of Technology, Poland
+
+Research interests:
+Hydrological modelling, groundwater flow modelling,
+remote sensing, GIS, vadose zone processes,
+groundwater recharge and water resources engineering.
+
+Academic portfolio:
+https://sites.google.com/view/vipinkoad
+
+## Citation
+
+If you use or adapt the scripts in this repository
+for your research, please cite this repository and
+acknowledge the relevant original data providers.
+
+Dataset DOI:
+https://doi.org/10.5067/MODIS/MOD16A2GF.061
+
+## Contributions
+
+Suggestions, improvements and scientific collaborations
+are welcome. Users may report issues or recommend
+improvements through GitHub.
+
+## Acknowledgements
+
+NASA for providing the MODIS satellite products and
+Google Earth Engine for providing the cloud-based
+geospatial analysis platform.
